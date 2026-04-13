@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的程式種子 - 期中報告展示</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-container">
+        <!-- 左側：p5.js 繪製的生長脈絡 -->
+        <div id="canvas-container"></div>
+        
+        <!-- 右側：展示作業的 iframe 區域 -->
+        <div id="display-area">
+            <div id="info-panel">
+                <h2 id="project-title">請選擇一個週次節點</h2>
+                <p id="project-desc">點擊左側藤蔓上的種子或葉子來查看作品。</p>
+            </div>
+            <iframe id="hw-frame" src="" frameborder="0"></iframe>
+        </div>
+    </div>
+    <script src="sketch.js"></script>
+</body>
+</html>
